@@ -1,13 +1,14 @@
 <script lang="ts">
   import type { SvelteComponent } from 'svelte';
-  import { Button, Facebook, Instagram, Twitter, BlueSky, Steam, Itch, TikTok, YouTube } from './Icons';
+  import { Button, Facebook, Instagram, Twitter, BlueSky, Steam, Itch, TikTok, YouTube, Discord } from './Icons';
 
   const socialMedia: [string, writeable<typeof SvelteComponent>][] = [
     // ['/', Facebook],
     // ['/', Instagram],
     ['https://x.com/BinarySunrise_', Twitter],
     ['https://bsky.app/profile/binarysunrise.bsky.social', BlueSky],
-    // ['/', Steam],
+    ['https://store.steampowered.com/app/2779420/Neon_Blitz/', Steam],
+    ['https://discord.gg/nFsxZJA4F6', Discord],
     ['https://binarysunrise.itch.io/', Itch],
     ['https://www.tiktok.com/@binary_sunrise', TikTok],
     ['https://www.youtube.com/@BinarySunrise_', YouTube],

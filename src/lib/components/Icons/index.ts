@@ -9,3 +9,4 @@ export { default as Twitter } from './Twitter.svelte';
 export { default as BlueSky } from './BlueSky.svelte';
 export { default as TikTok } from './TikTok.svelte';
 export { default as YouTube } from './YouTube.svelte';
+export { default as Discord } from './Discord.svelte';
